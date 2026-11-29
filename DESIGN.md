@@ -109,7 +109,7 @@ A warm achromatic pair of grounds with ink, one muted grey, one hairline tone an
 ### Neutral
 - **Warm Paper** (bg; bg-dark): the page ground and the tooltip's text colour.
 - **Pencil Grey** (muted; muted-dark): secondary copy: the tagline, project descriptions, the "Projects" heading, link rows, the footer, resting icon colour.
-- **Hairline** (faint; faint-dark): the footer rule, status pill border, image frame border, resting link underline, scrollbar thumb.
+- **Hairline** (faint; faint-dark): the footer rule, status pill border, logo tile border, resting link underline, scrollbar thumb.
 - **Wash** (wash; wash-dark): hover fill behind icon links, the placeholder behind the avatar and project images.
 
 ### Named Rules
@@ -150,7 +150,7 @@ Flat. Surfaces sit on the ground with no shadow; separation comes from whitespac
 
 ## Shapes
 
-Soft, small radii on interactive and framed elements, full rounds on the avatar and status pill, and 1px Hairline borders. Icon-link hit targets and tooltips use 6px corners; the project image frame uses 8px with a Hairline border and clips its contents; the avatar and the status pill are fully round. The focus outline is 1.5px Ink, offset 3px, with 4px corners.
+Soft, small radii on interactive and framed elements, full rounds on the avatar and status pill, and 1px Hairline borders. Icon-link hit targets and tooltips use 6px corners; the project logo tile uses 8px with a Hairline border; the avatar and the status pill are fully round. The focus outline is 1.5px Ink, offset 3px, with 4px corners.
 
 ## Components
 
@@ -166,9 +166,9 @@ Quiet glyphs that become a soft tile on hover.
 - **Motion:** fades in while rising 4px (translateY -4px to 0), 300ms exponential ease-out, on hover and on `:focus-visible`. Decorative to assistive tech; the link carries `aria-label`.
 
 ### Project Row (signature)
-- **Structure:** Title-weight name, optional status pill, trailing link row in Body Small; Pencil Grey description; optional framed image.
+- **Structure:** a 40px logo tile at left, 16px gap, then Title-weight name, optional status pill, trailing link row in Body Small, and a Pencil Grey description.
 - **Sibling dim:** while any row is hovered (on hover-capable devices) or contains focus, every other row drops to 45% opacity over 300ms exponential ease-out.
-- **Image:** light and dark captures served by `prefers-color-scheme`, inside the media frame (8px corners, Hairline border, Wash placeholder).
+- **Logo tile:** 40px square, 8px corners, Hairline border, Wash fill, the project's own mark inlined at 20px in Ink (`currentColor`, so it follows light and dark). A project with no mark yet gets the same tile as an empty dashed Hairline outline, never an invented logo. No screenshots in the list.
 
 ### Status Pill
 - **Style:** fully round, 1px Hairline border, no fill, Pencil Grey Label text at 400, 1px by 8px padding. States work status in plain words ("In progress").

@@ -1,6 +1,5 @@
-import type { ImageMetadata } from 'astro';
-import ahabLight from '../assets/projects/ahab-session-light.png';
-import ahabDark from '../assets/projects/ahab-session-dark.png';
+import ahabLogo from '../assets/logos/ahab.svg?raw';
+import stubbLogo from '../assets/logos/stubb.svg?raw';
 
 export interface ProjectLink {
   label: string;
@@ -12,11 +11,8 @@ export interface Project {
   description: string;
   status?: string;
   links: ProjectLink[];
-  image?: {
-    light: ImageMetadata;
-    dark?: ImageMetadata;
-    alt: string;
-  };
+  /** Inline SVG markup drawn in currentColor, so it follows light and dark mode. */
+  logo?: string;
 }
 
 export const projects: Project[] = [
@@ -34,16 +30,13 @@ export const projects: Project[] = [
       { label: 'useahab.com', href: 'https://useahab.com' },
       { label: 'GitHub', href: 'https://github.com/spelvia/ahab' },
     ],
-    image: {
-      light: ahabLight,
-      dark: ahabDark,
-      alt: 'An Ahab session: a request to add rate limiting to an API, the agent\'s completed plan, and the files it read and edited.',
-    },
+    logo: ahabLogo,
   },
   {
     name: 'stubb',
     description:
       'A Rust library for embedding coding agents, including Codex, Claude Code, Pi and any ACP agent, in your own application.',
     links: [{ label: 'GitHub', href: 'https://github.com/spelvia/stubb' }],
+    logo: stubbLogo,
   },
 ];
