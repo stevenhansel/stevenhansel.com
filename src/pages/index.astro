@@ -1,0 +1,52 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import SocialLinks from '../components/SocialLinks.astro';
+import ProjectItem from '../components/ProjectItem.astro';
+import { projects } from '../data/projects';
+import avatar from '../assets/avatar.jpg';
+
+const year = new Date().getFullYear();
+---
+
+<Base title="Steven Hansel" description="Steven Hansel is a robotics engineer and homelab enthusiast.">
+  <main class="mx-auto max-w-xl px-6 pt-20 pb-16 text-[15px] leading-relaxed sm:pt-32">
+    <header>
+      <Image
+        src={avatar}
+        alt="Steven Hansel"
+        width={112}
+        height={112}
+        loading="eager"
+        class="size-14 rounded-full bg-wash object-cover"
+      />
+      <h1 class="mt-6 font-semibold">Steven Hansel</h1>
+      <p class="text-muted">Robotics engineer, homelab enthusiast.</p>
+      <div class="mt-5">
+        <SocialLinks />
+      </div>
+    </header>
+
+    <section class="mt-16" aria-labelledby="projects">
+      <h2 id="projects" class="text-muted">Projects</h2>
+      <ul class="projects mt-6 space-y-10">
+        {projects.map((project) => <ProjectItem project={project} />)}
+      </ul>
+    </section>
+
+    <footer class="mt-24 border-t border-faint pt-6 text-sm text-muted">
+      © {year} Steven Hansel
+    </footer>
+  </main>
+</Base>
+
+<style>
+  .projects:has(:global(.project :focus-visible)) :global(.project:not(:has(:focus-visible))) {
+    opacity: 0.45;
+  }
+  @media (hover: hover) {
+    .projects:has(:global(.project:hover)) :global(.project:not(:hover)) {
+      opacity: 0.45;
+    }
+  }
+</style>

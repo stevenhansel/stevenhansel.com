@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "title": "Design System: Steven Hansel",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "oklch(0.986 0.002 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.002 95)",
+          "oklch(0.27 0.002 95)",
+          "oklch(0.39 0.002 95)",
+          "oklch(0.51 0.002 95)",
+          "oklch(0.63 0.002 95)",
+          "oklch(0.75 0.002 95)",
+          "oklch(0.87 0.002 95)",
+          "oklch(0.95 0.002 95)"
+        ]
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Warm Paper (dark)",
+        "canonical": "oklch(0.175 0.003 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.003 95)",
+          "oklch(0.27 0.003 95)",
+          "oklch(0.39 0.003 95)",
+          "oklch(0.51 0.003 95)",
+          "oklch(0.63 0.003 95)",
+          "oklch(0.75 0.003 95)",
+          "oklch(0.87 0.003 95)",
+          "oklch(0.95 0.003 95)"
+        ]
+      },
+      "fg": {
+        "role": "primary",
+        "displayName": "Ink",
+        "canonical": "oklch(0.22 0.004 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.004 95)",
+          "oklch(0.27 0.004 95)",
+          "oklch(0.39 0.004 95)",
+          "oklch(0.51 0.004 95)",
+          "oklch(0.63 0.004 95)",
+          "oklch(0.75 0.004 95)",
+          "oklch(0.87 0.004 95)",
+          "oklch(0.95 0.004 95)"
+        ]
+      },
+      "fg-dark": {
+        "role": "primary",
+        "displayName": "Ink (dark)",
+        "canonical": "oklch(0.93 0.004 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.004 95)",
+          "oklch(0.27 0.004 95)",
+          "oklch(0.39 0.004 95)",
+          "oklch(0.51 0.004 95)",
+          "oklch(0.63 0.004 95)",
+          "oklch(0.75 0.004 95)",
+          "oklch(0.87 0.004 95)",
+          "oklch(0.95 0.004 95)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Pencil Grey",
+        "canonical": "oklch(0.5 0.006 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.006 95)",
+          "oklch(0.27 0.006 95)",
+          "oklch(0.39 0.006 95)",
+          "oklch(0.51 0.006 95)",
+          "oklch(0.63 0.006 95)",
+          "oklch(0.75 0.006 95)",
+          "oklch(0.87 0.006 95)",
+          "oklch(0.95 0.006 95)"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Pencil Grey (dark)",
+        "canonical": "oklch(0.68 0.006 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.006 95)",
+          "oklch(0.27 0.006 95)",
+          "oklch(0.39 0.006 95)",
+          "oklch(0.51 0.006 95)",
+          "oklch(0.63 0.006 95)",
+          "oklch(0.75 0.006 95)",
+          "oklch(0.87 0.006 95)",
+          "oklch(0.95 0.006 95)"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(0.9 0.004 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.004 95)",
+          "oklch(0.27 0.004 95)",
+          "oklch(0.39 0.004 95)",
+          "oklch(0.51 0.004 95)",
+          "oklch(0.63 0.004 95)",
+          "oklch(0.75 0.004 95)",
+          "oklch(0.87 0.004 95)",
+          "oklch(0.95 0.004 95)"
+        ]
+      },
+      "faint-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark)",
+        "canonical": "oklch(0.29 0.004 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.004 95)",
+          "oklch(0.27 0.004 95)",
+          "oklch(0.39 0.004 95)",
+          "oklch(0.51 0.004 95)",
+          "oklch(0.63 0.004 95)",
+          "oklch(0.75 0.004 95)",
+          "oklch(0.87 0.004 95)",
+          "oklch(0.95 0.004 95)"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "oklch(0.955 0.003 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.003 95)",
+          "oklch(0.27 0.003 95)",
+          "oklch(0.39 0.003 95)",
+          "oklch(0.51 0.003 95)",
+          "oklch(0.63 0.003 95)",
+          "oklch(0.75 0.003 95)",
+          "oklch(0.87 0.003 95)",
+          "oklch(0.95 0.003 95)"
+        ]
+      },
+      "wash-dark": {
+        "role": "neutral",
+        "displayName": "Wash (dark)",
+        "canonical": "oklch(0.22 0.003 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.003 95)",
+          "oklch(0.27 0.003 95)",
+          "oklch(0.39 0.003 95)",
+          "oklch(0.51 0.003 95)",
+          "oklch(0.63 0.003 95)",
+          "oklch(0.75 0.003 95)",
+          "oklch(0.87 0.003 95)",
+          "oklch(0.95 0.003 95)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The person's name only; 600 at body size."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project names; 500 at body size."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Tagline, section heading, descriptions."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Project link rows and footer."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tooltip (500) and status pill (400) text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tooltip-lift",
+        "value": "0 4px 12px -2px rgb(0 0 0 / 0.18)",
+        "purpose": "Icon-link tooltip only; nothing at rest casts a shadow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The only easing curve."
+      },
+      {
+        "name": "duration-color",
+        "value": "200ms",
+        "purpose": "Colour and underline changes on links and icon links."
+      },
+      {
+        "name": "duration-reveal",
+        "value": "300ms",
+        "purpose": "Tooltip fade-and-rise (4px) and project sibling dim to 0.45 opacity."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Icon Link with Tooltip",
+      "kind": "nav",
+      "refersTo": "icon-link",
+      "description": "Social icon link: muted glyph on a 36px target, Wash tile and Ink glyph on hover, ink tooltip rising 4px on hover and focus.",
+      "html": "<ul class=\"ds-social\"><li><a class=\"ds-icon-link\" href=\"#\" aria-label=\"GitHub\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.930 0-1.31.465-2.38 1.235-3.220-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12\"/></svg><span class=\"ds-tooltip\" aria-hidden=\"true\">GitHub</span></a></li><li><a class=\"ds-icon-link\" href=\"#\" aria-label=\"Email\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M3.5 5.5h17a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-17a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1Zm-.5 1 9 6.5 9-6.5\"/></svg><span class=\"ds-tooltip\" aria-hidden=\"true\">Email</span></a></li></ul>",
+      "css": ".ds-social { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0 0 0 -8px; padding: 0; } .ds-icon-link { position: relative; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 6px; color: var(--color-muted); transition: color 200ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), background-color 200ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-icon-link:hover { background: var(--color-wash); color: var(--color-fg); } .ds-icon-link:focus-visible { outline: 1.5px solid var(--color-fg); outline-offset: 3px; } .ds-tooltip { pointer-events: none; position: absolute; top: 100%; left: 50%; margin-top: 6px; transform: translate(-50%, -4px); white-space: nowrap; border-radius: 6px; background: var(--color-fg); color: var(--color-bg); padding: 4px 8px; font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; font-size: 0.75rem; line-height: 1rem; font-weight: 500; opacity: 0; box-shadow: 0 4px 12px -2px rgb(0 0 0 / 0.18); transition: opacity 300ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), transform 300ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-icon-link:hover .ds-tooltip, .ds-icon-link:focus-visible .ds-tooltip { opacity: 1; transform: translate(-50%, 0); }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Muted inline link with a hairline underline that darkens to ink on hover.",
+      "html": "<a class=\"ds-link\" href=\"#\">useahab.com</a>",
+      "css": ".ds-link { font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; font-size: 0.875rem; color: var(--color-muted); text-decoration-line: underline; text-decoration-color: var(--color-faint); text-decoration-thickness: 1px; text-underline-offset: 3px; transition: text-decoration-color 200ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), color 200ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-link:hover { color: var(--color-fg); text-decoration-color: currentColor; } .ds-link:focus-visible { outline: 1.5px solid var(--color-fg); outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Status Pill",
+      "kind": "chip",
+      "refersTo": "status-pill",
+      "description": "Plain-words work status beside a project name.",
+      "html": "<span class=\"ds-pill\">In progress</span>",
+      "css": ".ds-pill { display: inline-block; border: 1px solid var(--color-faint); border-radius: 9999px; padding: 1px 8px; font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; font-size: 0.75rem; line-height: 1rem; color: var(--color-muted); }"
+    },
+    {
+      "name": "Project List",
+      "kind": "card",
+      "refersTo": "media-frame",
+      "description": "Signature project rows: name, status, trailing links, muted description; siblings dim to 45% while one is hovered or focused.",
+      "html": "<ul class=\"ds-projects\"><li class=\"ds-project\"><div class=\"ds-project-head\"><h3 class=\"ds-project-name\">Neptune</h3><span class=\"ds-pill\">In progress</span></div><p class=\"ds-project-desc\">A low-cost, 3D-printed robotic arm with six degrees of freedom.</p></li><li class=\"ds-project\"><div class=\"ds-project-head\"><h3 class=\"ds-project-name\">stubb</h3><ul class=\"ds-project-links\"><li><a class=\"ds-link\" href=\"#\">GitHub</a></li></ul></div><p class=\"ds-project-desc\">A Rust library for embedding coding agents in your own application.</p><div class=\"ds-media\"></div></li></ul>",
+      "css": ".ds-projects { list-style: none; margin: 0; padding: 0; max-width: 36rem; font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; font-size: 15px; line-height: 1.625; color: var(--color-fg); } .ds-project + .ds-project { margin-top: 40px; } .ds-project { transition: opacity 300ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-projects:has(.ds-project:hover) .ds-project:not(:hover), .ds-projects:has(.ds-project :focus-visible) .ds-project:not(:has(:focus-visible)) { opacity: 0.45; } .ds-project-head { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 10px; row-gap: 4px; } .ds-project-name { margin: 0; font-size: inherit; font-weight: 500; } .ds-project-links { margin-left: auto; display: flex; gap: 12px; list-style: none; padding: 0; } .ds-project-desc { margin: 4px 0 0; color: var(--color-muted); text-wrap: pretty; } .ds-media { margin-top: 16px; aspect-ratio: 16 / 10; border: 1px solid var(--color-faint); border-radius: 8px; background: var(--color-wash); overflow: hidden; } .ds-pill { display: inline-block; border: 1px solid var(--color-faint); border-radius: 9999px; padding: 1px 8px; font-size: 0.75rem; line-height: 1rem; color: var(--color-muted); } .ds-link { font-size: 0.875rem; color: var(--color-muted); text-decoration: underline 1px var(--color-faint); text-underline-offset: 3px; transition: color 200ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), text-decoration-color 200ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-link:hover { color: var(--color-fg); text-decoration-color: currentColor; }"
+    },
+    {
+      "name": "Profile Header",
+      "kind": "custom",
+      "refersTo": "avatar",
+      "description": "Avatar, semibold name and muted tagline at one size.",
+      "html": "<header class=\"ds-profile\"><div class=\"ds-avatar\"></div><h1 class=\"ds-name\">Steven Hansel</h1><p class=\"ds-tagline\">Robotics engineer, homelab enthusiast.</p></header>",
+      "css": ".ds-profile { font-family: 'Geist Variable', ui-sans-serif, system-ui, sans-serif; font-size: 15px; line-height: 1.625; color: var(--color-fg); } .ds-avatar { width: 56px; height: 56px; border-radius: 9999px; background: var(--color-wash); } .ds-name { margin: 24px 0 0; font-size: inherit; font-weight: 600; } .ds-tagline { margin: 0; color: var(--color-muted); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Ink on Warm Paper",
+    "overview": "The system is the category-standard personal page played straight: one narrow centred column, left-aligned text, a single type size for nearly everything, and no colour beyond ink. Hierarchy comes from weight and tone (ink against one muted grey), never from scale. The ground is a barely-warm near-white in light mode and a barely-warm near-black in dark mode, switched by the operating system's preference with no toggle.\n\nDensity is low and the rhythm is generous: wide vertical gaps between profile, projects and footer, and between project rows. Ornament is absent. The only depth is a soft shadow under the tooltip; the only borders are hairlines in the faint tone. Motion is short and uses one exponential ease-out curve.\n\nThe signature behaviour is attentional: when a project row is hovered or holds focus, its siblings fade to 45% opacity, so the one being read stands alone. Icon links reveal their label in an ink tooltip that rises 4px into place.",
+    "keyCharacteristics": [
+      "One family (Geist Variable), one size (15px) for name, headings and body; weight and tone carry hierarchy.",
+      "Achromatic warm neutrals (hue 95, chroma at or below 0.006); ink is the only \"accent\".",
+      "Hairline borders and a tonal wash instead of shadows and cards.",
+      "Light and dark are peers, following `prefers-color-scheme`.",
+      "One easing curve (exponential ease-out), 200ms for colour, 300ms for opacity and movement."
+    ],
+    "rules": [
+      {
+        "name": "The Ink-Only Rule",
+        "body": "There is no accent hue. Interactive emphasis is a move from Pencil Grey to Ink, or a Hairline underline darkening to Ink; never a colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paired Mode Rule",
+        "body": "Every colour token is defined twice, once in the `@theme` block and once in the `prefers-color-scheme: dark` override. A new token that lacks a dark value is incomplete.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Size Rule",
+        "body": "Name, section heading, project titles and body share 15px. Rank is expressed by weight (600 / 500 / 400) and tone (Ink / Pencil Grey), never by enlarging type.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Ground Rule",
+        "body": "Nothing at rest casts a shadow. A shadow is reserved for transient floating elements such as the tooltip.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** set new text at 15px and rank it with weight (600 / 500 / 400) and tone (Ink / Pencil Grey).",
+      "**Do** define every new colour in both the light `@theme` block and the dark override.",
+      "**Do** use the one exponential ease-out curve (`cubic-bezier(0.16, 1, 0.3, 1)`): 200ms for colour changes, 300ms for opacity and movement.",
+      "**Do** separate content with whitespace and 1px Hairline borders; frame images with the media frame.",
+      "**Do** give every interactive element the shared Ink focus outline and make hover-revealed content also appear on `:focus-visible`.",
+      "**Do** draw icons as inline SVG in one stroke weight (2px, rounded joins) or as filled brand marks."
+    ],
+    "donts": [
+      "**Don't** introduce an accent hue; emphasis moves from Pencil Grey to Ink.",
+      "**Don't** enlarge the name or headings into a display tier.",
+      "**Don't** put projects in cards or a grid; they are rows in one column.",
+      "**Don't** add shadows to anything at rest; the Tooltip lift is for floating elements only.",
+      "**Don't** add a manual theme toggle; mode follows the system."
+    ]
+  }
+}

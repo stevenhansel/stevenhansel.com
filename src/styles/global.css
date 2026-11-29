@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/geist';
+
+@theme {
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-bg: oklch(0.986 0.002 95);
+  --color-fg: oklch(0.22 0.004 95);
+  --color-muted: oklch(0.5 0.006 95);
+  --color-faint: oklch(0.9 0.004 95);
+  --color-wash: oklch(0.955 0.003 95);
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: oklch(0.175 0.003 95);
+    --color-fg: oklch(0.93 0.004 95);
+    --color-muted: oklch(0.68 0.006 95);
+    --color-faint: oklch(0.29 0.004 95);
+    --color-wash: oklch(0.22 0.003 95);
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+    scrollbar-color: var(--color-faint) var(--color-bg);
+  }
+
+  html {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-fg);
+    color: var(--color-bg);
+  }
+
+  :focus-visible {
+    outline: 1.5px solid var(--color-fg);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@utility link {
+  text-decoration-line: underline;
+  text-decoration-color: var(--color-faint);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 200ms var(--ease-out-expo), color 200ms var(--ease-out-expo);
+
+  &:hover {
+    text-decoration-color: currentColor;
+  }
+}

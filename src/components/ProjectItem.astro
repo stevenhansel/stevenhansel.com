@@ -1,0 +1,64 @@
+---
+import { getImage } from 'astro:assets';
+import type { Project } from '../data/projects';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+const { image } = project;
+
+const widths = [640, 1280];
+const light = image
+  ? await Promise.all(widths.map((w) => getImage({ src: image.light, width: w, format: 'webp' })))
+  : [];
+const dark = image?.dark
+  ? await Promise.all(widths.map((w) => getImage({ src: image.dark!, width: w, format: 'webp' })))
+  : [];
+const srcset = (set: typeof light) => set.map((img, i) => `${img.src} ${widths[i]}w`).join(', ');
+const sizes = '(min-width: 640px) 576px, calc(100vw - 48px)';
+---
+
+<li class="project transition-opacity duration-300 ease-out-expo">
+  <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+    <h3 class="font-medium">{project.name}</h3>
+    {
+      project.status && (
+        <span class="rounded-full border border-faint px-2 py-px text-xs text-muted">{project.status}</span>
+      )
+    }
+    {
+      project.links.length > 0 && (
+        <ul class="ml-auto flex gap-3 text-sm text-muted">
+          {project.links.map((l) => (
+            <li>
+              <a class="link hover:text-fg" href={l.href} target="_blank" rel="noopener noreferrer">
+                {l.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+  <p class="mt-1 text-muted text-pretty">{project.description}</p>
+  {
+    image && (
+      <picture class="mt-4 block overflow-hidden rounded-lg border border-faint bg-wash">
+        {dark.length > 0 && <source media="(prefers-color-scheme: dark)" srcset={srcset(dark)} sizes={sizes} />}
+        <img
+          src={light[1].src}
+          srcset={srcset(light)}
+          sizes={sizes}
+          alt={image.alt}
+          width={image.light.width}
+          height={image.light.height}
+          loading="lazy"
+          decoding="async"
+          class="block h-auto w-full"
+        />
+      </picture>
+    )
+  }
+</li>
