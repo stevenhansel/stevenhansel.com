@@ -36,7 +36,11 @@ export const projects: Project[] = [
     name: 'stubb',
     description:
       'A Rust library for embedding coding agents, including Codex, Claude Code, Pi and any ACP agent, in your own application.',
-    links: [{ label: 'GitHub', href: 'https://github.com/spelvia/stubb' }],
+    links: [
+      { label: 'crates.io', href: 'https://crates.io/crates/stubb' },
+      { label: 'docs.rs', href: 'https://docs.rs/stubb' },
+      { label: 'GitHub', href: 'https://github.com/spelvia/stubb' },
+    ],
     logo: stubbLogo,
   },
 ];
